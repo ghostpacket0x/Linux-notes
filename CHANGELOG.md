@@ -7,6 +7,7 @@ All notable changes to these notes are recorded here, newest first. The format f
 ### Added
 - Text processing with awk and sed, covering how each tool works, with a lab ([section 29](sections/29-text-processing-awk-and-sed.md)).
 - Server basics on Debian and Ubuntu, with a lab ([section 30](sections/30-server-basics-debian-ubuntu.md)).
+- Interfaces, routing, and DNS, with a lab ([section 31](sections/31-interfaces-routing-and-dns.md)).
 
 ## [1.0.0] - 2026-11-24
 
