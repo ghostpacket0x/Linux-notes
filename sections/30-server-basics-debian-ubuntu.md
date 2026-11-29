@@ -114,4 +114,4 @@ See section 17 for more on reading logs.
 
 ## Practice
 
-Try the hands-on lab for this section: [Labs/31-server-basics-practice.md](../Labs/31   -server-basics-practice.md)
+Try the hands-on lab for this section: [Labs/31-server-basics-practice.md](../Labs/31-server-basics-practice.md)
