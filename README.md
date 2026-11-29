@@ -70,6 +70,8 @@ New to Linux? Read sections 1 and 2 first, then try the practice task at the end
 28. [Reading manuals and docs](sections/28-reading-manuals-and-docs.md)
 
 
+31. [Interfaces, routing, and DNS](sections/31-interfaces-routing-and-dns.md)
+
 ## Glossary and contributing
 
 - [Glossary](GLOSSARY.md): short definitions of the terms used across the notes
