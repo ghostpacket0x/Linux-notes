@@ -36,6 +36,7 @@ Hands-on practice for each section. Each lab has a goal, the steps, what to chec
 | [30 Text processing](30-text-processing-practice.md) | [Section 29](../sections/29-text-processing-awk-and-sed.md) |
 | [31 Server basics](31-server-basics-practice.md) | [Section 30](../sections/30-server-basics-debian-ubuntu.md) |
 | [32 Interfaces and routing](32-interfaces-routing-practice.md) | [Section 31](../sections/31-interfaces-routing-and-dns.md) |
+| [33 Journalctl](33-journalctl-practice.md) | [Section 32](../sections/32-journalctl-log-analysis.md) |
 | [Games and challenges](games-and-challenges.md) | All sections |
 
 Use only systems you own or have permission to test. Never put passwords, flags, or lab answers in this folder.
