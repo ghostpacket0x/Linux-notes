@@ -13,6 +13,7 @@ All notable changes to these notes are recorded here, newest first. The format f
 - Resources page with practice sites, quick references, official documentation, and games and challenges ([RESOURCES.md](RESOURCES.md)).
 - Diagrams page with four visual guides: directory layout, command lookup, learning map, and troubleshooting flowchart ([DIAGRAMS.md](DIAGRAMS.md)).
 - Glossary refresh with ten new terms, including unit file, daemon-reload, routing table, and journal field.
+- Troubleshooting log: new entries for interrupted installs, sudo redirections, firewall lockouts, curl errors, and more.
 
 ### Changed
 - Games and challenges moved from the Labs folder to the resources page.
