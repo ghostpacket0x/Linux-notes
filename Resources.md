@@ -26,6 +26,21 @@ Useful places to learn, look things up, and practise. Each one is free to use.
 - [The Bash Guide](https://mywiki.wooledge.org/BashGuide): a thorough introduction to scripting
 - [GitHub Skills](https://skills.github.com): short hands-on courses for Git and GitHub
 
+## Games and challenges
+
+Games are a fun way to practise commands, because each one guides you through a safe environment.
+
+- [Linux Journey](https://linuxjourney.com): short lessons with examples, good for your first week
+- [cmdchallenge](https://cmdchallenge.com): one-line challenges, where each task asks for a single command that produces a set output
+- [Vim Adventures](https://vim-adventures.com): learn the vim editor by playing
+- [Command Line Murder Mystery](https://github.com/veltman/clmystery): solve a crime by searching files with `grep`, `cat`, and `less`
+- [TryHackMe Linux modules](https://tryhackme.com): guided Linux lessons with practice machines
+
+Rules for playing:
+
+- Never share passwords, flags, or answers from any game publicly, including in this repo.
+- If you get stuck, reread the matching section, then try `--help` or `man` before searching for the answer.
+
 ## Notes
 
 - Use the man pages on your own machine first (see [Reading manuals and docs](sections/28-reading-manuals-and-docs.md)). The online resources are for context and examples.
