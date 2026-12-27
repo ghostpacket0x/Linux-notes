@@ -50,3 +50,13 @@ Short definitions of terms used across the notes. Each term links to the section
 | **UUID** | A unique ID for a partition, more reliable than a device name for permanent mounts | [27](sections/27-disks-and-mounts.md) |
 | **VPN** | A secure tunnel to a private network, such as a Hack The Box lab | [13](sections/13-troubleshooting-log.md) |
 | **Wildcard** | Another name for a glob, such as `*.txt` | [2](sections/02-text-and-viewing.md) |
+| **Checksum** | A short value calculated from a file's contents. Matching checksums mean the files are almost certainly identical | [24](sections/24-backups-and-recovery.md) |
+| **daemon-reload** | A systemd command that makes it reread unit files after you edit one | [6](sections/06-services-and-logs.md) |
+| **Default route** | The route used for any destination that no other route matches, usually through your router | [31](sections/31-interfaces-routing-and-dns.md) |
+| **DNS** | The system that turns names such as `example.com` into IP addresses | [31](sections/31-interfaces-routing-and-dns.md) |
+| **Dotfile** | A file whose name starts with a dot, such as `~/.zshrc`. A plain `ls` hides it | [23](sections/23-environment-variables-and-path.md) |
+| **Dummy interface** | A virtual network interface that exists only inside your system, useful for testing routes safely | [31](sections/31-interfaces-routing-and-dns.md) |
+| **Gateway** | The device that forwards your traffic to other networks, such as your router | [31](sections/31-interfaces-routing-and-dns.md) |
+| **Journal field** | A named piece of data stored with each journal entry, such as `_SYSTEMD_UNIT` or `PRIORITY` | [32](sections/32-journalctl-log-analysis.md) |
+| **Routing table** | The list of rules that decide which interface and gateway each packet uses | [31](sections/31-interfaces-routing-and-dns.md) |
+| **Unit file** | A text file that describes a service for systemd. It ends in `.service` | [6](sections/06-services-and-logs.md) |
