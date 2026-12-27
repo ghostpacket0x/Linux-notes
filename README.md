@@ -83,7 +83,7 @@ New to Linux? Read sections 1 and 2 first, then try the practice task at the end
 ## Guides and reference
 
 - [Learning paths](LEARNING-PATHS.md): five routes through the notes (complete beginner, help desk, system administration, defensive security, and developer), with the topics in order for each
-- [Common mistakes](COMMON-MISTAKES.md): the errors beginners make most often, what to do instead, and which section covers each one
+- [Common mistakes](Common-MISTAKES.md): the errors beginners make most often, what to do instead, and which section covers each one
 - [Resources](Resources.md): practice sites, quick command lookups, and official documentation, with a "last checked" date
 - [Glossary](GLOSSARY.md): short definitions of the terms used across the notes, each linked to where it's explained
 - [Contributing](CONTRIBUTING.md): how to report a problem, suggest a change, and the writing rules for new entries
