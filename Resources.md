@@ -26,20 +26,35 @@ Useful places to learn, look things up, and practise. Each one is free to use.
 - [The Bash Guide](https://mywiki.wooledge.org/BashGuide): a thorough introduction to scripting
 - [GitHub Skills](https://skills.github.com): short hands-on courses for Git and GitHub
 
-## Games and challenges
+# Games and Challenges
 
-Games are a fun way to practise commands, because each one guides you through a safe environment.
+Games are a fun way to practise Linux. Each one teaches commands in a safe, guided setting, so you can make mistakes without risk to your own machine.
 
-- [Linux Journey](https://linuxjourney.com): short lessons with examples, good for your first week
-- [cmdchallenge](https://cmdchallenge.com): one-line challenges, where each task asks for a single command that produces a set output
-- [Vim Adventures](https://vim-adventures.com): learn the vim editor by playing
-- [Command Line Murder Mystery](https://github.com/veltman/clmystery): solve a crime by searching files with `grep`, `cat`, and `less`
-- [TryHackMe Linux modules](https://tryhackme.com): guided Linux lessons with practice machines
+> Check that each site still works before you start. Websites change, and some challenges may move or close.
 
-Rules for playing:
+## Beginner games
 
-- Never share passwords, flags, or answers from any game publicly, including in this repo.
-- If you get stuck, reread the matching section, then try `--help` or `man` before searching for the answer.
+| Game | Where | What it practises | Link to notes |
+|---|---|---|---|
+| **Linux Journey** | linuxjourney.com | Basic commands, files, permissions, and the terminal, with short lessons | [Sections 1 and 2](../sections/01-files-and-navigation.md) |
+| **cmdchallenge** | cmdchallenge.com | Short one-line challenges. Each task asks for a single command that produces a set output | [Sections 1 and 2](../sections/02-text-and-viewing.md) |
+| **Vim Adventures** | vim-adventures.com | Learning the vim editor by playing a game | [Section 2](../sections/02-text-and-viewing.md) |
+| **Command Line Murder Mystery** | GitHub: veltman/clmystery | Solving a crime by searching files with `grep`, `cat`, and `less` | [Section 2](../sections/02-text-and-viewing.md) |
+
+## Wargames (security-focused)
+
+| Game | Where | What it practises | Link to notes |
+|---|---|---|---|
+| **OverTheWire: Bandit** | overthewire.org/wargames/bandit | Finding files, reading hidden files, using SSH, and searching text. It starts at level 0 and gets harder | [Sections 1, 2, and 7](../sections/01-files-and-navigation.md) |
+
+Bandit uses SSH logins, so use the connection details on the site, not any shared copy. Each level's password is for that level only, so never post it publicly.
+
+## Platform rooms
+
+| Platform | What it practises | Link to notes |
+|---|---|---|
+| **TryHackMe** (Linux modules) | ----------------------------- | [Sections 1 to 10](../sections/01-files-and-navigation.md) |
+| **Hack The Box Academy** | ----------------------------- | [Section 7](../sections/07-networking.md) |
 
 ## Notes
 
