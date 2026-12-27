@@ -4,6 +4,8 @@ All notable changes to these notes are recorded here, newest first. The format f
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-27
+
 ### Added
 - Text processing with awk and sed, covering how each tool works, with a lab ([section 29](sections/29-text-processing-awk-and-sed.md)).
 - Server basics on Debian and Ubuntu, with a lab ([section 30](sections/30-server-basics-debian-ubuntu.md)).
@@ -12,8 +14,7 @@ All notable changes to these notes are recorded here, newest first. The format f
 - Common mistakes page, linking each error to the section that covers it ([COMMON-MISTAKES.md](COMMON-MISTAKES.md)).
 - Resources page with practice sites, quick references, official documentation, and games and challenges ([RESOURCES.md](RESOURCES.md)).
 - Diagrams page with four visual guides: directory layout, command lookup, learning map, and troubleshooting flowchart ([DIAGRAMS.md](DIAGRAMS.md)).
-- Glossary refresh with ten new terms, including unit file, daemon-reload, routing table, and journal field.
-- Troubleshooting log: new entries for interrupted installs, sudo redirections, firewall lockouts, curl errors, and more.
+- Glossary refresh with new terms, including unit file, daemon-reload, routing table, and journal field.
 
 ### Changed
 - Games and challenges moved from the Labs folder to the resources page.
