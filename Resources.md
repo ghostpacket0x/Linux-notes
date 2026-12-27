@@ -56,6 +56,12 @@ Bandit uses SSH logins, so use the connection details on the site, not any share
 | **TryHackMe** (Linux modules) | ----------------------------- | [Sections 1 to 10](../sections/01-files-and-navigation.md) |
 | **Hack The Box Academy** | ----------------------------- | [Section 7](../sections/07-networking.md) |
 
+## Rules for playing
+
+- Write down each command that solves a level, with a short note on why it worked.
+- Never share passwords, flags, or answers from any game publicly, including in this repo.
+- If you get stuck, reread the matching section, then try the command with `--help` or `man` before searching for the answer.
+
 ## Notes
 
 - Use the man pages on your own machine first (see [Reading manuals and docs](sections/28-reading-manuals-and-docs.md)). The online resources are for context and examples.
