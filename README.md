@@ -88,6 +88,7 @@ New to Linux? Read sections 1 and 2 first, then try the practice task at the end
 - [Glossary](GLOSSARY.md): short definitions of the terms used across the notes, each linked to where it's explained
 - [Contributing](CONTRIBUTING.md): how to report a problem, suggest a change, and the writing rules for new entries
 - [Changelog](CHANGELOG.md): what has been added and changed, newest first, with the latest release at the top
+- [Diagrams](DIAGRAMS.md): visual guides to where files live, how commands run, how the learning paths overlap, and how to troubleshoot
 
 ## License
 
