@@ -11,6 +11,7 @@ All notable changes to these notes are recorded here, newest first. The format f
 - Journalctl and log analysis, with a lab ([section 32](sections/32-journalctl-log-analysis.md)).
 - Common mistakes page, linking each error to the section that covers it ([COMMON-MISTAKES.md](COMMON-MISTAKES.md)).
 - Resources page with practice sites, quick references, official documentation, and games and challenges ([RESOURCES.md](RESOURCES.md)).
+- Diagrams page with four visual guides: directory layout, command lookup, learning map, and troubleshooting flowchart ([DIAGRAMS.md](DIAGRAMS.md)).
 
 ### Changed
 - Games and challenges moved from the Labs folder to the resources page.
