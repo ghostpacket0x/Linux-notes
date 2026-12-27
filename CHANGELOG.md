@@ -9,6 +9,12 @@ All notable changes to these notes are recorded here, newest first. The format f
 - Server basics on Debian and Ubuntu, with a lab ([section 30](sections/30-server-basics-debian-ubuntu.md)).
 - Interfaces, routing, and DNS, with a lab ([section 31](sections/31-interfaces-routing-and-dns.md)).
 - Journalctl and log analysis, with a lab ([section 32](sections/32-journalctl-log-analysis.md)).
+- Common mistakes page, linking each error to the section that covers it ([COMMON-MISTAKES.md](COMMON-MISTAKES.md)).
+- Resources page with practice sites, quick references, official documentation, and games and challenges ([RESOURCES.md](RESOURCES.md)).
+
+### Changed
+- Games and challenges moved from the Labs folder to the resources page.
+- The README has a "Guides and reference" section linking every root guide.
 
 ## [1.0.0] - 2026-11-24
 
