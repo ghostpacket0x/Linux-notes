@@ -42,6 +42,17 @@ Some entries are printing or niche tools that may not be installed on Kali by de
 | `expect` | Automates interactive programs | `expect` (not default) |
 | `gawk` | GNU awk (text processing) | `gawk` (usually pre-installed) |
 | `getopts` | Bash builtin for parsing script options | built-in |
+| `dpkg was interrupted, you must manually run 'sudo dpkg --configure -a'` | A package install was stopped part-way, for example by closing the terminal or pressing Ctrl+C | `sudo dpkg --configure -a`, then `sudo apt update` |
+| `sudo echo "text" > /etc/file` gives "Permission denied" | The shell opens the file as your user before `sudo` runs, so the redirection fails | Pipe into `sudo tee`: `echo "text" \| sudo tee /etc/file` |
+| `sudo: unable to resolve host <name>` | Your hostname isn't listed in `/etc/hosts`, so `sudo` can't look itself up | Add it: `echo "127.0.1.1 $(hostname)" \| sudo tee -a /etc/hosts` |
+| Connection drops right after `sudo ufw enable` | The firewall blocked SSH, which you were using to connect | Use console access, run `sudo ufw allow OpenSSH`, then `sudo ufw enable` again. Always allow SSH first |
+| `curl: (6) Could not resolve host: index.html` | The URL was missing `http://`, so curl read the file name as a host | Use the full address: `curl -i http://10.129.2.47/index.html` |
+| `curl: (7) Failed to connect ... Could not connect to server` | After many requests, a system blocked your address, or the service is down | Stop sending requests, wait, then test with one request, such as `curl -s http://<address>/` |
+| `Unit <name>.service could not be found` | The service name is wrong, or the service isn't installed | List the real names: `systemctl list-units --type=service \| grep <word>` |
+| `nc` to an SSH port shows "Protocol mismatch" | `nc` sends raw text, but SSH expects its own protocol, so the mismatch is expected | Connect with an SSH client instead: `ssh user@<address>`. `nc` is only for checking that a port is open |
+| `smbclient: NT_STATUS_IO_TIMEOUT` | The server never replied, often because a firewall drops the packets | Check the port's state with `nmap -p <port> <address>`. If it's `filtered`, a firewall is blocking it, so stop retrying |
+| `rm: remove write-protected regular file?` | The file's permissions don't allow writing, so `rm` asks before deleting it | Answer `n` to cancel. Answer `y` only after checking the file with `ls -l`, because the prompt is a warning, not an error |
+| `inverse host lookup failed: Unknown host` from `nc` | `nc` tries to look up the address backwards, and the name isn't in DNS | Harmless. Ignore it, or add `-n` to skip the lookup |
 
 > `env`, `printenv`, and `fuser` are covered in section 04. 
 
